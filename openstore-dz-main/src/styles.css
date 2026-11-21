@@ -722,7 +722,8 @@ button.gallery-main {
 @media (min-width: 1024px) {
   .gallery {
     position: sticky;
-    top: 88px;
+    /* Floating pill navbar: 12px top padding + 62px height + 8px gap = 82px */
+    top: 82px;
     align-self: start;
   }
 }

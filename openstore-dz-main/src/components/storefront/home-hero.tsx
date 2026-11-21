@@ -57,10 +57,17 @@ export function HomeHero({
 
   return (
     <section
-      className="home-hero-background overflow-hidden  border-bottom"
+      /*
+       * -mt-[82px]  pulls the section up to cover the transparent sticky-header
+       *             wrapper (pt-3 = 12px + pill h-[62px] = 62px + main pt-2 = 8px).
+       * pt-[82px]   adds the same amount back as top padding so hero CONTENT
+       *             stays below the floating navbar pill, unchanged.
+       * z-0         keeps the section behind z-30 navbar.
+       */
+      className="home-hero-background relative z-0 -mt-[82px] overflow-hidden border-bottom"
       style={heroBackgroundStyle}
     >
-      <div className="container-page grid items-center gap-10 py-10 sm:py-14 lg:grid-cols-[1fr_1.1fr] lg:gap-14 lg:py-20">
+      <div className="container-page grid items-center gap-10 pb-10 pt-[92px] sm:pb-14 sm:pt-[106px] lg:grid-cols-[1fr_1.1fr] lg:gap-14 lg:pb-20 lg:pt-[120px]">
         <div className="flex flex-col items-start">
           <span className="mb-4 inline-flex items-center gap-1.5 rounded-full border border-outline bg-[#fff]/20  px-3.5 py-1.5 text-xs font-semibold text-secondary">
             <span className="size-[7px] shrink-0 rounded-full bg-secondary" aria-hidden="true" />

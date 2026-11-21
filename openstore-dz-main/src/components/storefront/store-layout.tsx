@@ -23,6 +23,7 @@ export function StoreLayout({ children }: { children: React.ReactNode }) {
       <DemoBanner />
       <AnnouncementBar />
       <SiteHeader />
+      {/* Hero pulls itself up with -mt-[82px]; no extra top padding needed here */}
       <main className="page-bottom-pad flex-1 lg:pb-0">{children}</main>
       <SiteFooter />
       <CartDrawer />
