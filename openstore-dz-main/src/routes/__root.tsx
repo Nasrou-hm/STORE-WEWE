@@ -23,6 +23,7 @@ import { CartProvider } from "@/lib/cart";
 import { ServiceWorkerRegistrar } from "@/components/service-worker";
 import { Button } from "@/components/ui/button";
 import { DEFAULT_STORE_NAME } from "@/lib/store-name";
+import { Analytics } from "@vercel/analytics/react";
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   // Runs on the server for the first request and in the browser after, reading
@@ -100,6 +101,7 @@ function RootComponent() {
             <Outlet />
             <Toaster position="top-center" richColors closeButton />
             <ServiceWorkerRegistrar />
+            <Analytics />
           </CartProvider>
         </AuthProvider>
       </I18nProvider>
